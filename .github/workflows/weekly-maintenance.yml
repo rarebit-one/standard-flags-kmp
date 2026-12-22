@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   maintenance:
-    uses: rarebit-one/.github/.github/workflows/reusable-weekly-maintenance.yml@7891664c77dc04e71d16b968a5b8f9881a83942b # main @ 2026-10-01 (.github#148/#149: claude-sonnet-5-5, claude-code-action v1.0.236)
+    uses: rarebit-one/.github/.github/workflows/reusable-weekly-maintenance.yml@cfcedf45bf43d60ba0f0e46db74064a9f995bb86 # main @ 2026-12-22 (.github#223: setup-claude-code CLI 2.1.354 sha256-verified, claude-code-action v1.0.298)
     with:
       stack: kmp
       jdk-version: '21'
